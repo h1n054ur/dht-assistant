@@ -1,0 +1,13 @@
+voyage_id,ship_name,rig,tonnage,master,surgeon,departure_port,departure_country,departure_date,route,arrival_port,arrival_colony,arrival_date,days_at_sea,embarked_male,embarked_female,deaths
+vy01,Lantern Petrel,Barque,218,Avelune Lanternbough,Avelune Moonthistle,Vellorin Haven,Lumenreach,5 March 1835,Vellorin Haven; Glimmer Shoal; Hobart Town; Launceston,Launceston,Van Diemen's Land,17 June 1835,104,17,6,0
+vy02,Velvet Compass,Brig,249,Belvori Lanternbough,Belvori Moonthistle,Vellorin Haven,Lumenreach,6 April 1836,Vellorin Haven; Glimmer Shoal; Hobart Town; Launceston,Launceston,Van Diemen's Land,22 July 1836,107,18,5,0
+vy03,Copper Firefly,Ship,280,Cadrinel Lanternbough,Cadrinel Moonthistle,Vellorin Haven,Lumenreach,7 May 1837,Vellorin Haven; Glimmer Shoal; Hobart Town; Launceston,Launceston,Van Diemen's Land,25 August 1837,110,17,5,0
+vy04,Dappled Horizon,Schooner,311,Delvessa Lanternbough,Delvessa Moonthistle,Vellorin Haven,Lumenreach,8 March 1838,Vellorin Haven; Glimmer Shoal; Hobart Town; Launceston,Launceston,Van Diemen's Land,29 June 1838,113,16,6,0
+vy05,Thimble Aurora,Brigantine,342,Evrilo Lanternbough,Evrilo Moonthistle,Vellorin Haven,Lumenreach,9 April 1839,Vellorin Haven; Glimmer Shoal; Hobart Town; Launceston,Launceston,Van Diemen's Land,3 August 1839,116,16,6,0
+vy06,Wicker Moonrise,Barque,373,Fenvira Lanternbough,Fenvira Moonthistle,Vellorin Haven,Lumenreach,10 May 1840,Vellorin Haven; Glimmer Shoal; Hobart Town; Launceston,Launceston,Van Diemen's Land,6 September 1840,119,17,5,0
+vy07,Amber Cloudlet,Brig,404,Galveth Lanternbough,Galveth Moonthistle,Vellorin Haven,Lumenreach,11 March 1841,Vellorin Haven; Glimmer Shoal; Hobart Town; Launceston,Launceston,Van Diemen's Land,11 July 1841,122,17,5,0
+vy08,Parchment Gull,Ship,435,Helvori Lanternbough,Helvori Moonthistle,Vellorin Haven,Lumenreach,12 April 1842,Vellorin Haven; Glimmer Shoal; Hobart Town; Launceston,Launceston,Van Diemen's Land,15 August 1842,125,16,6,0
+vy09,Silver Bramble,Schooner,466,Istrenna Lanternbough,Istrenna Moonthistle,Vellorin Haven,Lumenreach,13 May 1843,Vellorin Haven; Glimmer Shoal; Hobart Town; Launceston,Launceston,Van Diemen's Land,18 September 1843,128,16,6,0
+vy10,Quiet Starling,Brigantine,497,Jolvian Lanternbough,,Launceston,Van Diemen's Land,7 February 1850,Launceston; Fablewater Reach; Hobart Town,Hobart Town,Van Diemen's Land,15 February 1850,8,3,2,0
+vy11,Mossy Comet,Barque,528,Kelvessa Lanternbough,,Launceston,Van Diemen's Land,7 February 1851,Launceston; Fablewater Reach; Hobart Town,Hobart Town,Van Diemen's Land,16 February 1851,9,4,1,0
+vy12,Willow Meteor,Brig,559,Luravel Lanternbough,,Launceston,Van Diemen's Land,7 February 1852,Launceston; Fablewater Reach; Hobart Town,Hobart Town,Van Diemen's Land,17 February 1852,10,4,1,0

@@ -1,0 +1,11 @@
+.env*
+.git
+.amp
+.cloudflared
+.wrangler
+.dev.vars
+node_modules
+dist
+.tsbuild
+src/client/paraglide
+src/client/routeTree.gen.ts

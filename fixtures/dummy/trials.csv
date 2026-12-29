@@ -1,0 +1,201 @@
+person_id,trial_place,trial_county,trial_country,lat,lon,trial_date,offence,sentence
+dm0001,Vellavon,Thimble Shire,Lumenreach,47.2500,-13.7500,11 June 1834,Invented charge: taking a crate of blue sealing wax,7 years
+dm0002,Zeravon,Thimble Shire,Veloria,47.2500,-13.0400,3 July 1835,Invented charge: removing six brass window catches,10 years
+dm0003,Orravon,Thimble Shire,Brindlemark,47.2500,-12.3300,6 November 1836,Invented charge: concealing a bundle of dyed sailcloth,14 years
+dm0004,Nuvavon,Thimble Shire,Asterfell,47.2500,-11.6200,21 October 1837,Invented charge: selling a borrowed orchard ladder,Life
+dm0005,Kelavon,Thimble Shire,Lumenreach,47.2500,-10.9100,9 June 1838,Invented charge: taking a numbered mill gear,7 years
+dm0006,Yaravon,Thimble Shire,Veloria,47.2500,-10.2000,10 June 1839,Invented charge: altering a ferry token register,10 years
+dm0007,Pevavon,Thimble Shire,Brindlemark,47.2500,-9.4900,20 March 1840,Invented charge: removing a coil of bell rope,14 years
+dm0008,Vellesset,Lantern Shire,Asterfell,47.8800,-13.7500,4 August 1841,Invented charge: taking a painted market awning,Life
+dm0009,Zeresset,Lantern Shire,Lumenreach,47.8800,-13.0400,1 November 1842,Invented charge: withholding a cooper's tool chest,7 years
+dm0010,Orresset,Lantern Shire,Veloria,47.8800,-12.3300,22 July 1834,Invented charge: exchanging stamped wool bales,10 years
+dm0011,Nuvesset,Lantern Shire,Brindlemark,47.8800,-11.6200,20 August 1835,Invented charge: removing a copper weather vane,14 years
+dm0012,Kelesset,Lantern Shire,Asterfell,47.8800,-10.9100,21 June 1836,Invented charge: taking a box of carved draughts pieces,Life
+dm0013,Yaresset,Lantern Shire,Lumenreach,47.8800,-10.2000,23 April 1837,Invented charge: concealing a roll of silver ribbon,7 years
+dm0014,Pevesset,Lantern Shire,Veloria,47.8800,-9.4900,29 August 1838,Invented charge: carrying off a seed merchant's scales,10 years
+dm0015,Vellindle,Wisp Shire,Brindlemark,48.5100,-13.7500,27 May 1839,Invented charge: removing a clockmaker's spring stock,14 years
+dm0016,Zerindle,Wisp Shire,Asterfell,48.5100,-13.0400,31 July 1840,Invented charge: taking a pair of enamel signboards,Life
+dm0017,Orrindle,Wisp Shire,Lumenreach,48.5100,-12.3300,24 June 1841,Invented charge: withholding a consignment of lamp wicks,7 years
+dm0018,Nuvindle,Wisp Shire,Veloria,48.5100,-11.6200,14 September 1842,Invented charge: replacing a stamped cargo docket,10 years
+dm0019,Kelindle,Wisp Shire,Brindlemark,48.5100,-10.9100,30 April 1834,Invented charge: taking a basket of turned wooden cups,14 years
+dm0020,Yarindle,Wisp Shire,Asterfell,48.5100,-10.2000,9 September 1835,Invented charge: removing a set of stone carving chisels,Life
+dm0021,Pevindle,Wisp Shire,Lumenreach,48.5100,-9.4900,22 July 1836,Invented charge: concealing a parcel of bookbinding leather,7 years
+dm0022,Vellorren,Parchment Shire,Veloria,49.1400,-13.7500,6 June 1837,Invented charge: taking a crate of glazed ink pots,10 years
+dm0023,Zerorren,Parchment Shire,Brindlemark,49.1400,-13.0400,10 August 1838,Invented charge: withholding a bundle of linen aprons,14 years
+dm0024,Orrorren,Parchment Shire,Asterfell,49.1400,-12.3300,3 October 1839,Invented charge: removing a shopkeeper's rain canopy,Life
+dm0025,Nuvorren,Parchment Shire,Lumenreach,49.1400,-11.6200,20 March 1840,Invented charge: exchanging two marked flour sacks,7 years
+dm0026,Kelorren,Parchment Shire,Veloria,49.1400,-10.9100,30 May 1841,Invented charge: taking a crate of blue sealing wax,10 years
+dm0027,Yarorren,Parchment Shire,Brindlemark,49.1400,-10.2000,8 September 1842,Invented charge: removing six brass window catches,14 years
+dm0028,Pevorren,Parchment Shire,Asterfell,49.1400,-9.4900,18 July 1834,Invented charge: concealing a bundle of dyed sailcloth,Life
+dm0029,Velluvia,Dapple Shire,Lumenreach,49.7700,-13.7500,8 May 1835,Invented charge: selling a borrowed orchard ladder,7 years
+dm0030,Zeruvia,Dapple Shire,Veloria,49.7700,-13.0400,29 November 1836,Invented charge: taking a numbered mill gear,10 years
+dm0031,Orruvia,Dapple Shire,Brindlemark,49.7700,-12.3300,26 May 1837,Invented charge: altering a ferry token register,14 years
+dm0032,Nuvuvia,Dapple Shire,Asterfell,49.7700,-11.6200,6 November 1838,Invented charge: removing a coil of bell rope,Life
+dm0033,Keluvia,Dapple Shire,Lumenreach,49.7700,-10.9100,6 November 1839,Invented charge: taking a painted market awning,7 years
+dm0034,Yaruvia,Dapple Shire,Veloria,49.7700,-10.2000,15 May 1840,Invented charge: withholding a cooper's tool chest,10 years
+dm0035,Pevuvia,Dapple Shire,Brindlemark,49.7700,-9.4900,4 August 1841,Invented charge: exchanging stamped wool bales,14 years
+dm0036,Vellerith,Velvet Shire,Asterfell,50.4000,-13.7500,8 September 1842,Invented charge: removing a copper weather vane,Life
+dm0037,Zererith,Velvet Shire,Lumenreach,50.4000,-13.0400,30 June 1834,Invented charge: taking a box of carved draughts pieces,7 years
+dm0038,Orrerith,Velvet Shire,Veloria,50.4000,-12.3300,31 October 1835,Invented charge: concealing a roll of silver ribbon,10 years
+dm0039,Nuverith,Velvet Shire,Brindlemark,50.4000,-11.6200,22 November 1836,Invented charge: carrying off a seed merchant's scales,14 years
+dm0040,Kelerith,Velvet Shire,Asterfell,50.4000,-10.9100,5 July 1837,Invented charge: removing a clockmaker's spring stock,Life
+dm0041,Yarerith,Velvet Shire,Lumenreach,50.4000,-10.2000,30 August 1838,Invented charge: taking a pair of enamel signboards,7 years
+dm0042,Peverith,Velvet Shire,Veloria,50.4000,-9.4900,12 October 1839,Invented charge: withholding a consignment of lamp wicks,10 years
+dm0043,Vellavon,Thimble Shire,Lumenreach,47.2500,-13.7500,17 April 1840,Invented charge: replacing a stamped cargo docket,14 years
+dm0044,Zeravon,Thimble Shire,Veloria,47.2500,-13.0400,25 May 1841,Invented charge: taking a basket of turned wooden cups,Life
+dm0045,Orravon,Thimble Shire,Brindlemark,47.2500,-12.3300,1 July 1842,Invented charge: removing a set of stone carving chisels,7 years
+dm0046,Nuvavon,Thimble Shire,Asterfell,47.2500,-11.6200,30 July 1834,Invented charge: concealing a parcel of bookbinding leather,10 years
+dm0047,Kelavon,Thimble Shire,Lumenreach,47.2500,-10.9100,7 September 1835,Invented charge: taking a crate of glazed ink pots,14 years
+dm0048,Yaravon,Thimble Shire,Veloria,47.2500,-10.2000,6 September 1836,Invented charge: withholding a bundle of linen aprons,Life
+dm0049,Pevavon,Thimble Shire,Brindlemark,47.2500,-9.4900,28 June 1837,Invented charge: removing a shopkeeper's rain canopy,7 years
+dm0050,Vellesset,Lantern Shire,Asterfell,47.8800,-13.7500,4 July 1838,Invented charge: exchanging two marked flour sacks,10 years
+dm0051,Zeresset,Lantern Shire,Lumenreach,47.8800,-13.0400,24 November 1839,Invented charge: taking a crate of blue sealing wax,14 years
+dm0052,Orresset,Lantern Shire,Veloria,47.8800,-12.3300,26 October 1840,Invented charge: removing six brass window catches,Life
+dm0053,Nuvesset,Lantern Shire,Brindlemark,47.8800,-11.6200,7 June 1841,Invented charge: concealing a bundle of dyed sailcloth,7 years
+dm0054,Kelesset,Lantern Shire,Asterfell,47.8800,-10.9100,24 May 1842,Invented charge: selling a borrowed orchard ladder,10 years
+dm0055,Yaresset,Lantern Shire,Lumenreach,47.8800,-10.2000,2 April 1834,Invented charge: taking a numbered mill gear,14 years
+dm0056,Pevesset,Lantern Shire,Veloria,47.8800,-9.4900,25 June 1835,Invented charge: altering a ferry token register,Life
+dm0057,Vellindle,Wisp Shire,Brindlemark,48.5100,-13.7500,11 September 1836,Invented charge: removing a coil of bell rope,7 years
+dm0058,Zerindle,Wisp Shire,Asterfell,48.5100,-13.0400,16 October 1837,Invented charge: taking a painted market awning,10 years
+dm0059,Orrindle,Wisp Shire,Lumenreach,48.5100,-12.3300,20 September 1838,Invented charge: withholding a cooper's tool chest,14 years
+dm0060,Nuvindle,Wisp Shire,Veloria,48.5100,-11.6200,11 October 1839,Invented charge: exchanging stamped wool bales,Life
+dm0061,Kelindle,Wisp Shire,Brindlemark,48.5100,-10.9100,31 July 1840,Invented charge: removing a copper weather vane,7 years
+dm0062,Yarindle,Wisp Shire,Asterfell,48.5100,-10.2000,11 September 1841,Invented charge: taking a box of carved draughts pieces,10 years
+dm0063,Pevindle,Wisp Shire,Lumenreach,48.5100,-9.4900,3 January 1843,Invented charge: concealing a roll of silver ribbon,14 years
+dm0064,Vellorren,Parchment Shire,Veloria,49.1400,-13.7500,7 July 1834,Invented charge: carrying off a seed merchant's scales,Life
+dm0065,Zerorren,Parchment Shire,Brindlemark,49.1400,-13.0400,12 November 1835,Invented charge: removing a clockmaker's spring stock,7 years
+dm0066,Orrorren,Parchment Shire,Asterfell,49.1400,-12.3300,12 November 1836,Invented charge: taking a pair of enamel signboards,10 years
+dm0067,Nuvorren,Parchment Shire,Lumenreach,49.1400,-11.6200,8 November 1837,Invented charge: withholding a consignment of lamp wicks,14 years
+dm0068,Kelorren,Parchment Shire,Veloria,49.1400,-10.9100,29 August 1838,Invented charge: replacing a stamped cargo docket,Life
+dm0069,Yarorren,Parchment Shire,Brindlemark,49.1400,-10.2000,14 September 1839,Invented charge: taking a basket of turned wooden cups,7 years
+dm0070,Pevorren,Parchment Shire,Asterfell,49.1400,-9.4900,19 September 1840,Invented charge: removing a set of stone carving chisels,10 years
+dm0071,Velluvia,Dapple Shire,Lumenreach,49.7700,-13.7500,12 June 1841,Invented charge: concealing a parcel of bookbinding leather,14 years
+dm0072,Zeruvia,Dapple Shire,Veloria,49.7700,-13.0400,9 September 1842,Invented charge: taking a crate of glazed ink pots,Life
+dm0073,Orruvia,Dapple Shire,Brindlemark,49.7700,-12.3300,24 July 1834,Invented charge: withholding a bundle of linen aprons,7 years
+dm0074,Nuvuvia,Dapple Shire,Asterfell,49.7700,-11.6200,12 October 1835,Invented charge: removing a shopkeeper's rain canopy,10 years
+dm0075,Keluvia,Dapple Shire,Lumenreach,49.7700,-10.9100,4 October 1836,Invented charge: exchanging two marked flour sacks,14 years
+dm0076,Yaruvia,Dapple Shire,Veloria,49.7700,-10.2000,26 October 1837,Invented charge: taking a crate of blue sealing wax,Life
+dm0077,Pevuvia,Dapple Shire,Brindlemark,49.7700,-9.4900,20 April 1838,Invented charge: removing six brass window catches,7 years
+dm0078,Vellerith,Velvet Shire,Asterfell,50.4000,-13.7500,25 December 1839,Invented charge: concealing a bundle of dyed sailcloth,10 years
+dm0079,Zererith,Velvet Shire,Lumenreach,50.4000,-13.0400,24 March 1840,Invented charge: selling a borrowed orchard ladder,14 years
+dm0080,Orrerith,Velvet Shire,Veloria,50.4000,-12.3300,10 August 1841,Invented charge: taking a numbered mill gear,Life
+dm0081,Nuverith,Velvet Shire,Brindlemark,50.4000,-11.6200,3 July 1842,Invented charge: altering a ferry token register,7 years
+dm0082,Kelerith,Velvet Shire,Asterfell,50.4000,-10.9100,29 July 1834,Invented charge: removing a coil of bell rope,10 years
+dm0083,Yarerith,Velvet Shire,Lumenreach,50.4000,-10.2000,22 April 1835,Invented charge: taking a painted market awning,14 years
+dm0084,Peverith,Velvet Shire,Veloria,50.4000,-9.4900,22 October 1836,Invented charge: withholding a cooper's tool chest,Life
+dm0085,Vellavon,Thimble Shire,Lumenreach,47.2500,-13.7500,30 October 1837,Invented charge: exchanging stamped wool bales,7 years
+dm0086,Zeravon,Thimble Shire,Veloria,47.2500,-13.0400,27 October 1838,Invented charge: removing a copper weather vane,10 years
+dm0087,Orravon,Thimble Shire,Brindlemark,47.2500,-12.3300,3 June 1839,Invented charge: taking a box of carved draughts pieces,14 years
+dm0088,Nuvavon,Thimble Shire,Asterfell,47.2500,-11.6200,19 May 1840,Invented charge: concealing a roll of silver ribbon,Life
+dm0089,Kelavon,Thimble Shire,Lumenreach,47.2500,-10.9100,25 November 1841,Invented charge: carrying off a seed merchant's scales,7 years
+dm0090,Yaravon,Thimble Shire,Veloria,47.2500,-10.2000,28 November 1842,Invented charge: removing a clockmaker's spring stock,10 years
+dm0091,Pevavon,Thimble Shire,Brindlemark,47.2500,-9.4900,24 September 1834,Invented charge: taking a pair of enamel signboards,14 years
+dm0092,Vellesset,Lantern Shire,Asterfell,47.8800,-13.7500,4 November 1835,Invented charge: withholding a consignment of lamp wicks,Life
+dm0093,Zeresset,Lantern Shire,Lumenreach,47.8800,-13.0400,2 December 1836,Invented charge: replacing a stamped cargo docket,7 years
+dm0094,Orresset,Lantern Shire,Veloria,47.8800,-12.3300,27 September 1837,Invented charge: taking a basket of turned wooden cups,10 years
+dm0095,Nuvesset,Lantern Shire,Brindlemark,47.8800,-11.6200,3 December 1838,Invented charge: removing a set of stone carving chisels,14 years
+dm0096,Kelesset,Lantern Shire,Asterfell,47.8800,-10.9100,14 August 1839,Invented charge: concealing a parcel of bookbinding leather,Life
+dm0097,Yaresset,Lantern Shire,Lumenreach,47.8800,-10.2000,14 April 1840,Invented charge: taking a crate of glazed ink pots,7 years
+dm0098,Pevesset,Lantern Shire,Veloria,47.8800,-9.4900,2 October 1841,Invented charge: withholding a bundle of linen aprons,10 years
+dm0099,Vellindle,Wisp Shire,Brindlemark,48.5100,-13.7500,19 July 1842,Invented charge: removing a shopkeeper's rain canopy,14 years
+dm0100,Zerindle,Wisp Shire,Asterfell,48.5100,-13.0400,18 April 1834,Invented charge: exchanging two marked flour sacks,Life
+dm0101,Orrindle,Wisp Shire,Lumenreach,48.5100,-12.3300,6 July 1835,Invented charge: taking a crate of blue sealing wax,7 years
+dm0102,Nuvindle,Wisp Shire,Veloria,48.5100,-11.6200,6 December 1836,Invented charge: removing six brass window catches,10 years
+dm0103,Kelindle,Wisp Shire,Brindlemark,48.5100,-10.9100,27 July 1837,Invented charge: concealing a bundle of dyed sailcloth,14 years
+dm0104,Yarindle,Wisp Shire,Asterfell,48.5100,-10.2000,26 September 1838,Invented charge: selling a borrowed orchard ladder,Life
+dm0105,Pevindle,Wisp Shire,Lumenreach,48.5100,-9.4900,28 July 1839,Invented charge: taking a numbered mill gear,7 years
+dm0106,Vellorren,Parchment Shire,Veloria,49.1400,-13.7500,30 August 1840,Invented charge: altering a ferry token register,10 years
+dm0107,Zerorren,Parchment Shire,Brindlemark,49.1400,-13.0400,5 August 1841,Invented charge: removing a coil of bell rope,14 years
+dm0108,Orrorren,Parchment Shire,Asterfell,49.1400,-12.3300,15 August 1842,Invented charge: taking a painted market awning,Life
+dm0109,Nuvorren,Parchment Shire,Lumenreach,49.1400,-11.6200,8 July 1834,Invented charge: withholding a cooper's tool chest,7 years
+dm0110,Kelorren,Parchment Shire,Veloria,49.1400,-10.9100,18 July 1835,Invented charge: exchanging stamped wool bales,10 years
+dm0111,Yarorren,Parchment Shire,Brindlemark,49.1400,-10.2000,10 July 1836,Invented charge: removing a copper weather vane,14 years
+dm0112,Pevorren,Parchment Shire,Asterfell,49.1400,-9.4900,10 July 1837,Invented charge: taking a box of carved draughts pieces,Life
+dm0113,Velluvia,Dapple Shire,Lumenreach,49.7700,-13.7500,27 November 1838,Invented charge: concealing a roll of silver ribbon,7 years
+dm0114,Zeruvia,Dapple Shire,Veloria,49.7700,-13.0400,19 August 1839,Invented charge: carrying off a seed merchant's scales,10 years
+dm0115,Orruvia,Dapple Shire,Brindlemark,49.7700,-12.3300,23 August 1840,Invented charge: removing a clockmaker's spring stock,14 years
+dm0116,Nuvuvia,Dapple Shire,Asterfell,49.7700,-11.6200,25 September 1841,Invented charge: taking a pair of enamel signboards,Life
+dm0117,Keluvia,Dapple Shire,Lumenreach,49.7700,-10.9100,3 September 1842,Invented charge: withholding a consignment of lamp wicks,7 years
+dm0118,Yaruvia,Dapple Shire,Veloria,49.7700,-10.2000,19 March 1834,Invented charge: replacing a stamped cargo docket,10 years
+dm0119,Pevuvia,Dapple Shire,Brindlemark,49.7700,-9.4900,1 November 1835,Invented charge: taking a basket of turned wooden cups,14 years
+dm0120,Vellerith,Velvet Shire,Asterfell,50.4000,-13.7500,6 June 1836,Invented charge: removing a set of stone carving chisels,Life
+dm0121,Zererith,Velvet Shire,Lumenreach,50.4000,-13.0400,12 June 1837,Invented charge: concealing a parcel of bookbinding leather,7 years
+dm0122,Orrerith,Velvet Shire,Veloria,50.4000,-12.3300,26 June 1838,Invented charge: taking a crate of glazed ink pots,10 years
+dm0123,Nuverith,Velvet Shire,Brindlemark,50.4000,-11.6200,2 December 1839,Invented charge: withholding a bundle of linen aprons,14 years
+dm0124,Kelerith,Velvet Shire,Asterfell,50.4000,-10.9100,18 March 1840,Invented charge: removing a shopkeeper's rain canopy,Life
+dm0125,Yarerith,Velvet Shire,Lumenreach,50.4000,-10.2000,10 October 1841,Invented charge: exchanging two marked flour sacks,7 years
+dm0126,Peverith,Velvet Shire,Veloria,50.4000,-9.4900,20 October 1842,Invented charge: taking a crate of blue sealing wax,10 years
+dm0127,Vellavon,Thimble Shire,Lumenreach,47.2500,-13.7500,2 June 1834,Invented charge: removing six brass window catches,14 years
+dm0128,Zeravon,Thimble Shire,Veloria,47.2500,-13.0400,19 September 1835,Invented charge: concealing a bundle of dyed sailcloth,Life
+dm0129,Orravon,Thimble Shire,Brindlemark,47.2500,-12.3300,20 September 1836,Invented charge: selling a borrowed orchard ladder,7 years
+dm0130,Nuvavon,Thimble Shire,Asterfell,47.2500,-11.6200,18 March 1837,Invented charge: taking a numbered mill gear,10 years
+dm0131,Kelavon,Thimble Shire,Lumenreach,47.2500,-10.9100,13 June 1838,Invented charge: altering a ferry token register,14 years
+dm0132,Yaravon,Thimble Shire,Veloria,47.2500,-10.2000,8 October 1839,Invented charge: removing a coil of bell rope,Life
+dm0133,Pevavon,Thimble Shire,Brindlemark,47.2500,-9.4900,23 July 1840,Invented charge: taking a painted market awning,7 years
+dm0134,Vellesset,Lantern Shire,Asterfell,47.8800,-13.7500,31 October 1841,Invented charge: withholding a cooper's tool chest,10 years
+dm0135,Zeresset,Lantern Shire,Lumenreach,47.8800,-13.0400,3 July 1842,Invented charge: exchanging stamped wool bales,14 years
+dm0136,Orresset,Lantern Shire,Veloria,47.8800,-12.3300,13 April 1834,Invented charge: removing a copper weather vane,Life
+dm0137,Nuvesset,Lantern Shire,Brindlemark,47.8800,-11.6200,10 July 1835,Invented charge: taking a box of carved draughts pieces,7 years
+dm0138,Kelesset,Lantern Shire,Asterfell,47.8800,-10.9100,15 September 1836,Invented charge: concealing a roll of silver ribbon,10 years
+dm0139,Yaresset,Lantern Shire,Lumenreach,47.8800,-10.2000,18 April 1837,Invented charge: carrying off a seed merchant's scales,14 years
+dm0140,Pevesset,Lantern Shire,Veloria,47.8800,-9.4900,8 June 1838,Invented charge: removing a clockmaker's spring stock,Life
+dm0141,Vellindle,Wisp Shire,Brindlemark,48.5100,-13.7500,28 October 1839,Invented charge: taking a pair of enamel signboards,7 years
+dm0142,Zerindle,Wisp Shire,Asterfell,48.5100,-13.0400,18 October 1840,Invented charge: withholding a consignment of lamp wicks,10 years
+dm0143,Orrindle,Wisp Shire,Lumenreach,48.5100,-12.3300,12 November 1841,Invented charge: replacing a stamped cargo docket,14 years
+dm0144,Nuvindle,Wisp Shire,Veloria,48.5100,-11.6200,9 July 1842,Invented charge: taking a basket of turned wooden cups,Life
+dm0145,Kelindle,Wisp Shire,Brindlemark,48.5100,-10.9100,28 August 1834,Invented charge: removing a set of stone carving chisels,7 years
+dm0146,Yarindle,Wisp Shire,Asterfell,48.5100,-10.2000,30 October 1835,Invented charge: concealing a parcel of bookbinding leather,10 years
+dm0147,Pevindle,Wisp Shire,Lumenreach,48.5100,-9.4900,22 December 1836,Invented charge: taking a crate of glazed ink pots,14 years
+dm0148,Vellorren,Parchment Shire,Veloria,49.1400,-13.7500,30 October 1837,Invented charge: withholding a bundle of linen aprons,Life
+dm0149,Zerorren,Parchment Shire,Brindlemark,49.1400,-13.0400,12 July 1838,Invented charge: removing a shopkeeper's rain canopy,7 years
+dm0150,Orrorren,Parchment Shire,Asterfell,49.1400,-12.3300,14 October 1839,Invented charge: exchanging two marked flour sacks,10 years
+dm0151,Nuvorren,Parchment Shire,Lumenreach,49.1400,-11.6200,1 April 1840,Invented charge: taking a crate of blue sealing wax,14 years
+dm0152,Kelorren,Parchment Shire,Veloria,49.1400,-10.9100,8 November 1841,Invented charge: removing six brass window catches,Life
+dm0153,Yarorren,Parchment Shire,Brindlemark,49.1400,-10.2000,3 December 1842,Invented charge: concealing a bundle of dyed sailcloth,7 years
+dm0154,Pevorren,Parchment Shire,Asterfell,49.1400,-9.4900,24 July 1834,Invented charge: selling a borrowed orchard ladder,10 years
+dm0155,Velluvia,Dapple Shire,Lumenreach,49.7700,-13.7500,3 November 1835,Invented charge: taking a numbered mill gear,14 years
+dm0156,Zeruvia,Dapple Shire,Veloria,49.7700,-13.0400,13 December 1836,Invented charge: altering a ferry token register,Life
+dm0157,Orruvia,Dapple Shire,Brindlemark,49.7700,-12.3300,2 July 1837,Invented charge: removing a coil of bell rope,7 years
+dm0158,Nuvuvia,Dapple Shire,Asterfell,49.7700,-11.6200,12 September 1838,Invented charge: taking a painted market awning,10 years
+dm0159,Keluvia,Dapple Shire,Lumenreach,49.7700,-10.9100,28 August 1839,Invented charge: withholding a cooper's tool chest,14 years
+dm0160,Yaruvia,Dapple Shire,Veloria,49.7700,-10.2000,11 July 1840,Invented charge: exchanging stamped wool bales,Life
+dm0161,Pevuvia,Dapple Shire,Brindlemark,49.7700,-9.4900,11 May 1841,Invented charge: removing a copper weather vane,7 years
+dm0162,Vellerith,Velvet Shire,Asterfell,50.4000,-13.7500,12 December 1842,Invented charge: taking a box of carved draughts pieces,10 years
+dm0163,Zererith,Velvet Shire,Lumenreach,50.4000,-13.0400,13 August 1834,Invented charge: concealing a roll of silver ribbon,14 years
+dm0164,Orrerith,Velvet Shire,Veloria,50.4000,-12.3300,12 June 1835,Invented charge: carrying off a seed merchant's scales,Life
+dm0165,Nuverith,Velvet Shire,Brindlemark,50.4000,-11.6200,17 May 1836,Invented charge: removing a clockmaker's spring stock,7 years
+dm0166,Kelerith,Velvet Shire,Asterfell,50.4000,-10.9100,6 July 1837,Invented charge: taking a pair of enamel signboards,10 years
+dm0167,Yarerith,Velvet Shire,Lumenreach,50.4000,-10.2000,28 August 1838,Invented charge: withholding a consignment of lamp wicks,14 years
+dm0168,Peverith,Velvet Shire,Veloria,50.4000,-9.4900,21 August 1839,Invented charge: replacing a stamped cargo docket,Life
+dm0169,Vellavon,Thimble Shire,Lumenreach,47.2500,-13.7500,14 August 1840,Invented charge: taking a basket of turned wooden cups,7 years
+dm0170,Zeravon,Thimble Shire,Veloria,47.2500,-13.0400,3 December 1841,Invented charge: removing a set of stone carving chisels,10 years
+dm0171,Orravon,Thimble Shire,Brindlemark,47.2500,-12.3300,24 October 1842,Invented charge: concealing a parcel of bookbinding leather,14 years
+dm0172,Nuvavon,Thimble Shire,Asterfell,47.2500,-11.6200,2 October 1834,Invented charge: taking a crate of glazed ink pots,Life
+dm0173,Kelavon,Thimble Shire,Lumenreach,47.2500,-10.9100,26 April 1835,Invented charge: withholding a bundle of linen aprons,7 years
+dm0174,Yaravon,Thimble Shire,Veloria,47.2500,-10.2000,9 September 1836,Invented charge: removing a shopkeeper's rain canopy,10 years
+dm0175,Pevavon,Thimble Shire,Brindlemark,47.2500,-9.4900,21 August 1837,Invented charge: exchanging two marked flour sacks,14 years
+dm0176,Vellesset,Lantern Shire,Asterfell,47.8800,-13.7500,21 July 1838,Invented charge: taking a crate of blue sealing wax,Life
+dm0177,Zeresset,Lantern Shire,Lumenreach,47.8800,-13.0400,29 October 1839,Invented charge: removing six brass window catches,7 years
+dm0178,Orresset,Lantern Shire,Veloria,47.8800,-12.3300,5 April 1840,Invented charge: concealing a bundle of dyed sailcloth,10 years
+dm0179,Nuvesset,Lantern Shire,Brindlemark,47.8800,-11.6200,29 April 1841,Invented charge: selling a borrowed orchard ladder,14 years
+dm0180,Kelesset,Lantern Shire,Asterfell,47.8800,-10.9100,9 July 1842,Invented charge: taking a numbered mill gear,Life
+dm0181,Yaresset,Lantern Shire,Lumenreach,47.8800,-10.2000,13 March 1834,Invented charge: altering a ferry token register,7 years
+dm0182,Pevesset,Lantern Shire,Veloria,47.8800,-9.4900,17 August 1835,Invented charge: removing a coil of bell rope,10 years
+dm0183,Vellindle,Wisp Shire,Brindlemark,48.5100,-13.7500,27 October 1836,Invented charge: taking a painted market awning,14 years
+dm0184,Zerindle,Wisp Shire,Asterfell,48.5100,-13.0400,17 March 1837,Invented charge: withholding a cooper's tool chest,Life
+dm0185,Orrindle,Wisp Shire,Lumenreach,48.5100,-12.3300,22 October 1838,Invented charge: exchanging stamped wool bales,7 years
+dm0186,Nuvindle,Wisp Shire,Veloria,48.5100,-11.6200,8 June 1839,Invented charge: removing a copper weather vane,10 years
+dm0187,Kelindle,Wisp Shire,Brindlemark,48.5100,-10.9100,11 April 1840,Invented charge: taking a box of carved draughts pieces,14 years
+dm0188,Yarindle,Wisp Shire,Asterfell,48.5100,-10.2000,7 June 1841,Invented charge: concealing a roll of silver ribbon,Life
+dm0189,Pevindle,Wisp Shire,Lumenreach,48.5100,-9.4900,29 October 1842,Invented charge: carrying off a seed merchant's scales,7 years
+dm0190,Vellorren,Parchment Shire,Veloria,49.1400,-13.7500,20 October 1834,Invented charge: removing a clockmaker's spring stock,10 years
+dm0191,Zerorren,Parchment Shire,Brindlemark,49.1400,-13.0400,24 April 1835,Invented charge: taking a pair of enamel signboards,14 years
+dm0192,Orrorren,Parchment Shire,Asterfell,49.1400,-12.3300,13 August 1836,Invented charge: withholding a consignment of lamp wicks,Life
+dm0193,Nuvorren,Parchment Shire,Lumenreach,49.1400,-11.6200,15 September 1837,Invented charge: replacing a stamped cargo docket,7 years
+dm0194,Kelorren,Parchment Shire,Veloria,49.1400,-10.9100,16 July 1838,Invented charge: taking a basket of turned wooden cups,10 years
+dm0195,Yarorren,Parchment Shire,Brindlemark,49.1400,-10.2000,28 October 1839,Invented charge: removing a set of stone carving chisels,14 years
+dm0196,Pevorren,Parchment Shire,Asterfell,49.1400,-9.4900,19 July 1840,Invented charge: concealing a parcel of bookbinding leather,Life
+dm0197,Velluvia,Dapple Shire,Lumenreach,49.7700,-13.7500,9 May 1841,Invented charge: taking a crate of glazed ink pots,7 years
+dm0198,Zeruvia,Dapple Shire,Veloria,49.7700,-13.0400,11 June 1842,Invented charge: withholding a bundle of linen aprons,10 years
+dm0199,Orruvia,Dapple Shire,Brindlemark,49.7700,-12.3300,18 October 1834,Invented charge: removing a shopkeeper's rain canopy,14 years
+dm0200,Nuvuvia,Dapple Shire,Asterfell,49.7700,-11.6200,2 June 1835,Invented charge: exchanging two marked flour sacks,Life

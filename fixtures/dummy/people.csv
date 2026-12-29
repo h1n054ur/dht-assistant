@@ -1,0 +1,201 @@
+person_id,name,gender,birth_year,birth_place,birth_country,trade,religion,literacy
+dm0001,Avelune Amberquill,female,1808,Vellavon,Lumenreach,Basket frame maker,Anglican,Read and write
+dm0002,Belvori Amberquill,male,1799,Zeravon,Veloria,Linen spool winder,Catholic,Read
+dm0003,Cadrinel Amberquill,male,1805,Orravon,Brindlemark,Canal gate fitter,Presbyterian,None
+dm0004,Delvessa Amberquill,male,1795,Nuvavon,Asterfell,Copper kettle finisher,Methodist,Read and write
+dm0005,Evrilo Amberquill,female,1810,Kelavon,Lumenreach,Seed packet folder,Quaker,Read
+dm0006,Fenvira Amberquill,male,1790,Yaravon,Veloria,Rope mat plaiter,Jewish,None
+dm0007,Galveth Amberquill,male,1797,Pevavon,Brindlemark,Wool bale stitcher,Anglican,Read and write
+dm0008,Helvori Amberquill,male,1795,Vellesset,Asterfell,Window latch filer,Catholic,Read
+dm0009,Istrenna Amberquill,female,1805,Zeresset,Lumenreach,Clay tile sorter,Presbyterian,None
+dm0010,Jolvian Amberquill,male,1810,Orresset,Veloria,Orchard ladder maker,Methodist,Read and write
+dm0011,Kelvessa Amberquill,male,1792,Nuvesset,Brindlemark,Sail patch cutter,Quaker,Read
+dm0012,Luravel Amberquill,male,1789,Kelesset,Asterfell,Millstone dresser,Jewish,None
+dm0013,Melvori Amberquill,female,1804,Yaresset,Lumenreach,Cooper's hoop shaper,Anglican,Read and write
+dm0014,Nelvessa Amberquill,male,1791,Pevesset,Veloria,Wooden comb carver,Catholic,Read
+dm0015,Orvilo Amberquill,male,1795,Vellindle,Brindlemark,Net float turner,Presbyterian,None
+dm0016,Pelveth Amberquill,male,1796,Zerindle,Asterfell,Paper mould repairer,Methodist,Read and write
+dm0017,Quenvara Amberquill,female,1806,Orrindle,Lumenreach,Wax seal caster,Quaker,Read
+dm0018,Relvori Amberquill,male,1811,Nuvindle,Veloria,Harness buckle polisher,Jewish,None
+dm0019,Selvessa Amberquill,male,1807,Kelindle,Brindlemark,Spindle oil preparer,Anglican,Read and write
+dm0020,Telvian Amberquill,male,1787,Yarindle,Asterfell,Reed screen weaver,Catholic,Read
+dm0021,Avelune Brindlefern,female,1808,Pevindle,Lumenreach,Cart axle greaser,Presbyterian,None
+dm0022,Belvori Brindlefern,male,1797,Vellorren,Veloria,Slate edge trimmer,Methodist,Read and write
+dm0023,Cadrinel Brindlefern,male,1785,Zerorren,Brindlemark,Wicker crate builder,Quaker,Read
+dm0024,Delvessa Brindlefern,male,1796,Orrorren,Asterfell,Flax bundle grader,Jewish,None
+dm0025,Evrilo Brindlefern,female,1795,Nuvorren,Lumenreach,Brick mould cleaner,Anglican,Read and write
+dm0026,Fenvira Brindlefern,male,1793,Kelorren,Veloria,Bellows leather cutter,Catholic,Read
+dm0027,Galveth Brindlefern,male,1807,Yarorren,Brindlemark,Tallow wick braider,Presbyterian,None
+dm0028,Helvori Brindlefern,male,1805,Pevorren,Asterfell,Dye vat stirrer,Methodist,Read and write
+dm0029,Istrenna Brindlefern,female,1793,Velluvia,Lumenreach,Leather offcut sorter,Quaker,Read
+dm0030,Jolvian Brindlefern,male,1800,Zeruvia,Veloria,Canvas roll measurer,Jewish,None
+dm0031,Kelvessa Brindlefern,male,1790,Orruvia,Brindlemark,Hearth tile setter,Anglican,Read and write
+dm0032,Luravel Brindlefern,male,1808,Nuvuvia,Asterfell,Quarry wedge smith,Catholic,Read
+dm0033,Melvori Brindlefern,female,1813,Keluvia,Lumenreach,Cask bung cutter,Presbyterian,None
+dm0034,Nelvessa Brindlefern,male,1795,Yaruvia,Veloria,Ferry rope keeper,Methodist,Read and write
+dm0035,Orvilo Brindlefern,male,1813,Pevuvia,Brindlemark,Timber tally clerk,Quaker,Read
+dm0036,Pelveth Brindlefern,male,1788,Vellerith,Asterfell,Grain scoop carver,Jewish,None
+dm0037,Quenvara Brindlefern,female,1804,Zererith,Lumenreach,Garden sieve maker,Anglican,Read and write
+dm0038,Relvori Brindlefern,male,1800,Orrerith,Veloria,Boot last turner,Catholic,Read
+dm0039,Selvessa Brindlefern,male,1812,Nuverith,Brindlemark,Tin lantern puncher,Presbyterian,None
+dm0040,Telvian Brindlefern,male,1797,Kelerith,Asterfell,Roof peg splitter,Methodist,Read and write
+dm0041,Avelune Cindermere,female,1809,Yarerith,Lumenreach,Sack cord spinner,Quaker,Read
+dm0042,Belvori Cindermere,male,1803,Peverith,Veloria,Salt pan raker,Jewish,None
+dm0043,Cadrinel Cindermere,male,1788,Vellavon,Lumenreach,Packing straw binder,Anglican,Read and write
+dm0044,Delvessa Cindermere,male,1797,Zeravon,Veloria,Basket frame maker,Catholic,Read
+dm0045,Evrilo Cindermere,female,1790,Orravon,Brindlemark,Linen spool winder,Presbyterian,None
+dm0046,Fenvira Cindermere,male,1800,Nuvavon,Asterfell,Canal gate fitter,Methodist,Read and write
+dm0047,Galveth Cindermere,male,1808,Kelavon,Lumenreach,Copper kettle finisher,Quaker,Read
+dm0048,Helvori Cindermere,male,1791,Yaravon,Veloria,Seed packet folder,Jewish,None
+dm0049,Istrenna Cindermere,female,1795,Pevavon,Brindlemark,Rope mat plaiter,Anglican,Read and write
+dm0050,Jolvian Cindermere,male,1814,Vellesset,Asterfell,Wool bale stitcher,Catholic,Read
+dm0051,Kelvessa Cindermere,male,1785,Zeresset,Lumenreach,Window latch filer,Presbyterian,None
+dm0052,Luravel Cindermere,male,1810,Orresset,Veloria,Clay tile sorter,Methodist,Read and write
+dm0053,Melvori Cindermere,female,1814,Nuvesset,Brindlemark,Orchard ladder maker,Quaker,Read
+dm0054,Nelvessa Cindermere,male,1786,Kelesset,Asterfell,Sail patch cutter,Jewish,None
+dm0055,Orvilo Cindermere,male,1795,Yaresset,Lumenreach,Millstone dresser,Anglican,Read and write
+dm0056,Pelveth Cindermere,male,1790,Pevesset,Veloria,Cooper's hoop shaper,Catholic,Read
+dm0057,Quenvara Cindermere,female,1800,Vellindle,Brindlemark,Wooden comb carver,Presbyterian,None
+dm0058,Relvori Cindermere,male,1789,Zerindle,Asterfell,Net float turner,Methodist,Read and write
+dm0059,Selvessa Cindermere,male,1792,Orrindle,Lumenreach,Paper mould repairer,Quaker,Read
+dm0060,Telvian Cindermere,male,1790,Nuvindle,Veloria,Wax seal caster,Jewish,None
+dm0061,Avelune Dapplewick,female,1809,Kelindle,Brindlemark,Harness buckle polisher,Anglican,Read and write
+dm0062,Belvori Dapplewick,male,1803,Yarindle,Asterfell,Spindle oil preparer,Catholic,Read
+dm0063,Cadrinel Dapplewick,male,1797,Pevindle,Lumenreach,Reed screen weaver,Presbyterian,None
+dm0064,Delvessa Dapplewick,male,1806,Vellorren,Veloria,Cart axle greaser,Methodist,Read and write
+dm0065,Evrilo Dapplewick,female,1792,Zerorren,Brindlemark,Slate edge trimmer,Quaker,Read
+dm0066,Fenvira Dapplewick,male,1786,Orrorren,Asterfell,Wicker crate builder,Jewish,None
+dm0067,Galveth Dapplewick,male,1795,Nuvorren,Lumenreach,Flax bundle grader,Anglican,Read and write
+dm0068,Helvori Dapplewick,male,1793,Kelorren,Veloria,Brick mould cleaner,Catholic,Read
+dm0069,Istrenna Dapplewick,female,1810,Yarorren,Brindlemark,Bellows leather cutter,Presbyterian,None
+dm0070,Jolvian Dapplewick,male,1786,Pevorren,Asterfell,Tallow wick braider,Methodist,Read and write
+dm0071,Kelvessa Dapplewick,male,1792,Velluvia,Lumenreach,Dye vat stirrer,Quaker,Read
+dm0072,Luravel Dapplewick,male,1786,Zeruvia,Veloria,Leather offcut sorter,Jewish,None
+dm0073,Melvori Dapplewick,female,1788,Orruvia,Brindlemark,Canvas roll measurer,Anglican,Read and write
+dm0074,Nelvessa Dapplewick,male,1810,Nuvuvia,Asterfell,Hearth tile setter,Catholic,Read
+dm0075,Orvilo Dapplewick,male,1802,Keluvia,Lumenreach,Quarry wedge smith,Presbyterian,None
+dm0076,Pelveth Dapplewick,male,1807,Yaruvia,Veloria,Cask bung cutter,Methodist,Read and write
+dm0077,Quenvara Dapplewick,female,1785,Pevuvia,Brindlemark,Ferry rope keeper,Quaker,Read
+dm0078,Relvori Dapplewick,male,1794,Vellerith,Asterfell,Timber tally clerk,Jewish,None
+dm0079,Selvessa Dapplewick,male,1811,Zererith,Lumenreach,Grain scoop carver,Anglican,Read and write
+dm0080,Telvian Dapplewick,male,1793,Orrerith,Veloria,Garden sieve maker,Catholic,Read
+dm0081,Avelune Emberloft,female,1787,Nuverith,Brindlemark,Boot last turner,Presbyterian,None
+dm0082,Belvori Emberloft,male,1795,Kelerith,Asterfell,Tin lantern puncher,Methodist,Read and write
+dm0083,Cadrinel Emberloft,male,1794,Yarerith,Lumenreach,Roof peg splitter,Quaker,Read
+dm0084,Delvessa Emberloft,male,1800,Peverith,Veloria,Sack cord spinner,Jewish,None
+dm0085,Evrilo Emberloft,female,1799,Vellavon,Lumenreach,Salt pan raker,Anglican,Read and write
+dm0086,Fenvira Emberloft,male,1803,Zeravon,Veloria,Packing straw binder,Catholic,Read
+dm0087,Galveth Emberloft,male,1814,Orravon,Brindlemark,Basket frame maker,Presbyterian,None
+dm0088,Helvori Emberloft,male,1794,Nuvavon,Asterfell,Linen spool winder,Methodist,Read and write
+dm0089,Istrenna Emberloft,female,1806,Kelavon,Lumenreach,Canal gate fitter,Quaker,Read
+dm0090,Jolvian Emberloft,male,1795,Yaravon,Veloria,Copper kettle finisher,Jewish,None
+dm0091,Kelvessa Emberloft,male,1804,Pevavon,Brindlemark,Seed packet folder,Anglican,Read and write
+dm0092,Luravel Emberloft,male,1806,Vellesset,Asterfell,Rope mat plaiter,Catholic,Read
+dm0093,Melvori Emberloft,female,1805,Zeresset,Lumenreach,Wool bale stitcher,Presbyterian,None
+dm0094,Nelvessa Emberloft,male,1800,Orresset,Veloria,Window latch filer,Methodist,Read and write
+dm0095,Orvilo Emberloft,male,1814,Nuvesset,Brindlemark,Clay tile sorter,Quaker,Read
+dm0096,Pelveth Emberloft,male,1802,Kelesset,Asterfell,Orchard ladder maker,Jewish,None
+dm0097,Quenvara Emberloft,female,1794,Yaresset,Lumenreach,Sail patch cutter,Anglican,Read and write
+dm0098,Relvori Emberloft,male,1789,Pevesset,Veloria,Millstone dresser,Catholic,Read
+dm0099,Selvessa Emberloft,male,1793,Vellindle,Brindlemark,Cooper's hoop shaper,Presbyterian,None
+dm0100,Telvian Emberloft,male,1805,Zerindle,Asterfell,Wooden comb carver,Methodist,Read and write
+dm0101,Avelune Fablecroft,female,1812,Orrindle,Lumenreach,Net float turner,Quaker,Read
+dm0102,Belvori Fablecroft,male,1807,Nuvindle,Veloria,Paper mould repairer,Jewish,None
+dm0103,Cadrinel Fablecroft,male,1800,Kelindle,Brindlemark,Wax seal caster,Anglican,Read and write
+dm0104,Delvessa Fablecroft,male,1811,Yarindle,Asterfell,Harness buckle polisher,Catholic,Read
+dm0105,Evrilo Fablecroft,female,1804,Pevindle,Lumenreach,Spindle oil preparer,Presbyterian,None
+dm0106,Fenvira Fablecroft,male,1799,Vellorren,Veloria,Reed screen weaver,Methodist,Read and write
+dm0107,Galveth Fablecroft,male,1814,Zerorren,Brindlemark,Cart axle greaser,Quaker,Read
+dm0108,Helvori Fablecroft,male,1787,Orrorren,Asterfell,Slate edge trimmer,Jewish,None
+dm0109,Istrenna Fablecroft,female,1800,Nuvorren,Lumenreach,Wicker crate builder,Anglican,Read and write
+dm0110,Jolvian Fablecroft,male,1792,Kelorren,Veloria,Flax bundle grader,Catholic,Read
+dm0111,Kelvessa Fablecroft,male,1793,Yarorren,Brindlemark,Brick mould cleaner,Presbyterian,None
+dm0112,Luravel Fablecroft,male,1796,Pevorren,Asterfell,Bellows leather cutter,Methodist,Read and write
+dm0113,Melvori Fablecroft,female,1811,Velluvia,Lumenreach,Tallow wick braider,Quaker,Read
+dm0114,Nelvessa Fablecroft,male,1809,Zeruvia,Veloria,Dye vat stirrer,Jewish,None
+dm0115,Orvilo Fablecroft,male,1810,Orruvia,Brindlemark,Leather offcut sorter,Anglican,Read and write
+dm0116,Pelveth Fablecroft,male,1814,Nuvuvia,Asterfell,Canvas roll measurer,Catholic,Read
+dm0117,Quenvara Fablecroft,female,1807,Keluvia,Lumenreach,Hearth tile setter,Presbyterian,None
+dm0118,Relvori Fablecroft,male,1803,Yaruvia,Veloria,Quarry wedge smith,Methodist,Read and write
+dm0119,Selvessa Fablecroft,male,1799,Pevuvia,Brindlemark,Cask bung cutter,Quaker,Read
+dm0120,Telvian Fablecroft,male,1796,Vellerith,Asterfell,Ferry rope keeper,Jewish,None
+dm0121,Avelune Glimmerholt,female,1785,Zererith,Lumenreach,Timber tally clerk,Anglican,Read and write
+dm0122,Belvori Glimmerholt,male,1785,Orrerith,Veloria,Grain scoop carver,Catholic,Read
+dm0123,Cadrinel Glimmerholt,male,1786,Nuverith,Brindlemark,Garden sieve maker,Presbyterian,None
+dm0124,Delvessa Glimmerholt,male,1790,Kelerith,Asterfell,Boot last turner,Methodist,Read and write
+dm0125,Evrilo Glimmerholt,female,1799,Yarerith,Lumenreach,Tin lantern puncher,Quaker,Read
+dm0126,Fenvira Glimmerholt,male,1800,Peverith,Veloria,Roof peg splitter,Jewish,None
+dm0127,Galveth Glimmerholt,male,1798,Vellavon,Lumenreach,Sack cord spinner,Anglican,Read and write
+dm0128,Helvori Glimmerholt,male,1792,Zeravon,Veloria,Salt pan raker,Catholic,Read
+dm0129,Istrenna Glimmerholt,female,1808,Orravon,Brindlemark,Packing straw binder,Presbyterian,None
+dm0130,Jolvian Glimmerholt,male,1803,Nuvavon,Asterfell,Basket frame maker,Methodist,Read and write
+dm0131,Kelvessa Glimmerholt,male,1786,Kelavon,Lumenreach,Linen spool winder,Quaker,Read
+dm0132,Luravel Glimmerholt,male,1810,Yaravon,Veloria,Canal gate fitter,Jewish,None
+dm0133,Melvori Glimmerholt,female,1795,Pevavon,Brindlemark,Copper kettle finisher,Anglican,Read and write
+dm0134,Nelvessa Glimmerholt,male,1796,Vellesset,Asterfell,Seed packet folder,Catholic,Read
+dm0135,Orvilo Glimmerholt,male,1788,Zeresset,Lumenreach,Rope mat plaiter,Presbyterian,None
+dm0136,Pelveth Glimmerholt,male,1801,Orresset,Veloria,Wool bale stitcher,Methodist,Read and write
+dm0137,Quenvara Glimmerholt,female,1811,Nuvesset,Brindlemark,Window latch filer,Quaker,Read
+dm0138,Relvori Glimmerholt,male,1794,Kelesset,Asterfell,Clay tile sorter,Jewish,None
+dm0139,Selvessa Glimmerholt,male,1795,Yaresset,Lumenreach,Orchard ladder maker,Anglican,Read and write
+dm0140,Telvian Glimmerholt,male,1787,Pevesset,Veloria,Sail patch cutter,Catholic,Read
+dm0141,Avelune Hushwillow,female,1797,Vellindle,Brindlemark,Millstone dresser,Presbyterian,None
+dm0142,Belvori Hushwillow,male,1799,Zerindle,Asterfell,Cooper's hoop shaper,Methodist,Read and write
+dm0143,Cadrinel Hushwillow,male,1800,Orrindle,Lumenreach,Wooden comb carver,Quaker,Read
+dm0144,Delvessa Hushwillow,male,1808,Nuvindle,Veloria,Net float turner,Jewish,None
+dm0145,Evrilo Hushwillow,female,1808,Kelindle,Brindlemark,Paper mould repairer,Anglican,Read and write
+dm0146,Fenvira Hushwillow,male,1793,Yarindle,Asterfell,Wax seal caster,Catholic,Read
+dm0147,Galveth Hushwillow,male,1785,Pevindle,Lumenreach,Harness buckle polisher,Presbyterian,None
+dm0148,Helvori Hushwillow,male,1797,Vellorren,Veloria,Spindle oil preparer,Methodist,Read and write
+dm0149,Istrenna Hushwillow,female,1812,Zerorren,Brindlemark,Reed screen weaver,Quaker,Read
+dm0150,Jolvian Hushwillow,male,1795,Orrorren,Asterfell,Cart axle greaser,Jewish,None
+dm0151,Kelvessa Hushwillow,male,1807,Nuvorren,Lumenreach,Slate edge trimmer,Anglican,Read and write
+dm0152,Luravel Hushwillow,male,1797,Kelorren,Veloria,Wicker crate builder,Catholic,Read
+dm0153,Melvori Hushwillow,female,1787,Yarorren,Brindlemark,Flax bundle grader,Presbyterian,None
+dm0154,Nelvessa Hushwillow,male,1798,Pevorren,Asterfell,Brick mould cleaner,Methodist,Read and write
+dm0155,Orvilo Hushwillow,male,1813,Velluvia,Lumenreach,Bellows leather cutter,Quaker,Read
+dm0156,Pelveth Hushwillow,male,1805,Zeruvia,Veloria,Tallow wick braider,Jewish,None
+dm0157,Quenvara Hushwillow,female,1792,Orruvia,Brindlemark,Dye vat stirrer,Anglican,Read and write
+dm0158,Relvori Hushwillow,male,1813,Nuvuvia,Asterfell,Leather offcut sorter,Catholic,Read
+dm0159,Selvessa Hushwillow,male,1795,Keluvia,Lumenreach,Canvas roll measurer,Presbyterian,None
+dm0160,Telvian Hushwillow,male,1809,Yaruvia,Veloria,Hearth tile setter,Methodist,Read and write
+dm0161,Avelune Ivoryfen,female,1793,Pevuvia,Brindlemark,Quarry wedge smith,Quaker,Read
+dm0162,Belvori Ivoryfen,male,1800,Vellerith,Asterfell,Cask bung cutter,Jewish,None
+dm0163,Cadrinel Ivoryfen,male,1799,Zererith,Lumenreach,Ferry rope keeper,Anglican,Read and write
+dm0164,Delvessa Ivoryfen,male,1792,Orrerith,Veloria,Timber tally clerk,Catholic,Read
+dm0165,Evrilo Ivoryfen,female,1792,Nuverith,Brindlemark,Grain scoop carver,Presbyterian,None
+dm0166,Fenvira Ivoryfen,male,1813,Kelerith,Asterfell,Garden sieve maker,Methodist,Read and write
+dm0167,Galveth Ivoryfen,male,1804,Yarerith,Lumenreach,Boot last turner,Quaker,Read
+dm0168,Helvori Ivoryfen,male,1807,Peverith,Veloria,Tin lantern puncher,Jewish,None
+dm0169,Istrenna Ivoryfen,female,1808,Vellavon,Lumenreach,Roof peg splitter,Anglican,Read and write
+dm0170,Jolvian Ivoryfen,male,1796,Zeravon,Veloria,Sack cord spinner,Catholic,Read
+dm0171,Kelvessa Ivoryfen,male,1814,Orravon,Brindlemark,Salt pan raker,Presbyterian,None
+dm0172,Luravel Ivoryfen,male,1803,Nuvavon,Asterfell,Packing straw binder,Methodist,Read and write
+dm0173,Melvori Ivoryfen,female,1786,Kelavon,Lumenreach,Basket frame maker,Quaker,Read
+dm0174,Nelvessa Ivoryfen,male,1797,Yaravon,Veloria,Linen spool winder,Jewish,None
+dm0175,Orvilo Ivoryfen,male,1808,Pevavon,Brindlemark,Canal gate fitter,Anglican,Read and write
+dm0176,Pelveth Ivoryfen,male,1810,Vellesset,Asterfell,Copper kettle finisher,Catholic,Read
+dm0177,Quenvara Ivoryfen,female,1807,Zeresset,Lumenreach,Seed packet folder,Presbyterian,None
+dm0178,Relvori Ivoryfen,male,1808,Orresset,Veloria,Rope mat plaiter,Methodist,Read and write
+dm0179,Selvessa Ivoryfen,male,1802,Nuvesset,Brindlemark,Wool bale stitcher,Quaker,Read
+dm0180,Telvian Ivoryfen,male,1809,Kelesset,Asterfell,Window latch filer,Jewish,None
+dm0181,Avelune Juniperweft,female,1806,Yaresset,Lumenreach,Clay tile sorter,Anglican,Read and write
+dm0182,Belvori Juniperweft,male,1797,Pevesset,Veloria,Orchard ladder maker,Catholic,Read
+dm0183,Cadrinel Juniperweft,male,1786,Vellindle,Brindlemark,Sail patch cutter,Presbyterian,None
+dm0184,Delvessa Juniperweft,male,1786,Zerindle,Asterfell,Millstone dresser,Methodist,Read and write
+dm0185,Evrilo Juniperweft,female,1805,Orrindle,Lumenreach,Cooper's hoop shaper,Quaker,Read
+dm0186,Fenvira Juniperweft,male,1793,Nuvindle,Veloria,Wooden comb carver,Jewish,None
+dm0187,Galveth Juniperweft,male,1801,Kelindle,Brindlemark,Net float turner,Anglican,Read and write
+dm0188,Helvori Juniperweft,male,1813,Yarindle,Asterfell,Paper mould repairer,Catholic,Read
+dm0189,Istrenna Juniperweft,female,1787,Pevindle,Lumenreach,Wax seal caster,Presbyterian,None
+dm0190,Jolvian Juniperweft,male,1799,Vellorren,Veloria,Harness buckle polisher,Methodist,Read and write
+dm0191,Kelvessa Juniperweft,male,1790,Zerorren,Brindlemark,Spindle oil preparer,Quaker,Read
+dm0192,Luravel Juniperweft,male,1789,Orrorren,Asterfell,Reed screen weaver,Jewish,None
+dm0193,Melvori Juniperweft,female,1814,Nuvorren,Lumenreach,Cart axle greaser,Anglican,Read and write
+dm0194,Nelvessa Juniperweft,male,1792,Kelorren,Veloria,Slate edge trimmer,Catholic,Read
+dm0195,Orvilo Juniperweft,male,1796,Yarorren,Brindlemark,Wicker crate builder,Presbyterian,None
+dm0196,Pelveth Juniperweft,male,1785,Pevorren,Asterfell,Flax bundle grader,Methodist,Read and write
+dm0197,Quenvara Juniperweft,female,1802,Velluvia,Lumenreach,Brick mould cleaner,Quaker,Read
+dm0198,Relvori Juniperweft,male,1786,Zeruvia,Veloria,Bellows leather cutter,Jewish,None
+dm0199,Selvessa Juniperweft,male,1797,Orruvia,Brindlemark,Tallow wick braider,Anglican,Read and write
+dm0200,Telvian Juniperweft,male,1795,Nuvuvia,Asterfell,Dye vat stirrer,Catholic,Read

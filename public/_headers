@@ -1,0 +1,19 @@
+# Cross-origin isolation for the application.
+/*
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Embedder-Policy: require-corp
+
+# The auth pages are deliberately not isolated. COEP: require-corp blocks any
+# cross-origin subresource that does not opt in, and Turnstile is a
+# cross-origin iframe.
+/sign-in
+  Cross-Origin-Opener-Policy: unsafe-none
+  Cross-Origin-Embedder-Policy: unsafe-none
+
+/reset
+  Cross-Origin-Opener-Policy: unsafe-none
+  Cross-Origin-Embedder-Policy: unsafe-none
+
+/welcome
+  Cross-Origin-Opener-Policy: unsafe-none
+  Cross-Origin-Embedder-Policy: unsafe-none

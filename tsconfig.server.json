@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2023"],
+    "types": ["node", "bun"],
+    "outDir": "./.tsbuild/server",
+    "tsBuildInfoFile": "./.tsbuild/server.tsbuildinfo"
+  },
+  // Shared modules are added here one at a time as the server needs them.
+  "include": ["src/server/**/*", "src/shared/search.ts", "src/shared/sheets.ts"]
+}

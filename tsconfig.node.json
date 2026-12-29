@@ -1,0 +1,26 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "lib": [
+      "ES2023"
+    ],
+    "types": [
+      "node",
+      "bun"
+    ],
+    "outDir": "./.tsbuild/node",
+    "tsBuildInfoFile": "./.tsbuild/node.tsbuildinfo"
+  },
+  "include": [
+    "vite.config.ts",
+    "vitest.config.ts",
+    "build/**/*",
+    "scripts/**/*",
+    "drizzle.config.ts"
+  ],
+  "references": [
+    {
+      "path": "./tsconfig.server.json"
+    }
+  ]
+}

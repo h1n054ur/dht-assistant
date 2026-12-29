@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+/* Class-based dark mode. The class is set on <html> by the inline script in
+   index.html before first paint, so there is no flash of the wrong theme. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Tokens are declared with literal values in a NON-inline @theme block, and the
+   dark palette overrides the same token names on .dark.
+
+   This ordering is deliberate and was verified in a browser against Tailwind
+   4.3.3. The tempting alternative -- raw channels in :root/.dark mapped through
+   @theme, e.g. `@theme { --color-surface: rgb(var(--ch-surface)) }` -- is
+   silently broken: @theme emits into `:root, :host`, so --color-surface is
+   substituted once against :root's channels, and descendants inherit that
+   computed value. Redefining the channels on .dark then changes nothing.
+   The inline variant of @theme fixes that by inlining the var() into every
+   utility, but it is banned here, so tokens carry literal values instead and
+   .dark replaces them wholesale. */
+@theme {
+  --color-canvas: oklch(0.985 0.002 250);
+  --color-surface: oklch(1 0 0);
+  --color-surface-raised: oklch(0.972 0.003 250);
+  --color-border: oklch(0.905 0.005 250);
+  --color-ink: oklch(0.21 0.01 250);
+  --color-ink-muted: oklch(0.52 0.012 250);
+  --color-accent: oklch(0.53 0.13 230);
+  --color-accent-ink: oklch(0.99 0 0);
+  --color-danger: oklch(0.55 0.19 25);
+  --color-accent-soft: oklch(0.945 0.03 230);
+
+  /* The map needs land and sea to separate clearly at a glance, which is a
+     stronger requirement than surface-vs-canvas has in the rest of the UI, so
+     it gets its own pair rather than borrowing theirs. */
+  --color-map-sea: oklch(0.93 0.025 232);
+  /* The path of one life. Warm, so it never reads as another elevation band. */
+  --color-journey: oklch(0.45 0.17 28);
+  --color-map-land: oklch(0.975 0.008 95);
+  --color-map-coast: oklch(0.72 0.03 232);
+
+
+  /* Terrain.
+     Hypsometric tints follow Tom Patterson's cross-blended convention and top
+     out at Mt Ossa's 1,617m -- a Himalayan ramp would collapse everything
+     below the treeline into one green. Hillshade shadow and highlight are warm
+     rather than pure black and white, which is what produces the washed-out
+     photographic grey. */
+  --color-relief-0: oklch(0.86 0.05 118);
+  --color-relief-1: oklch(0.82 0.07 120);
+  --color-relief-2: oklch(0.76 0.08 118);
+  --color-relief-3: oklch(0.74 0.07 100);
+  --color-relief-4: oklch(0.70 0.07 80);
+  --color-relief-5: oklch(0.69 0.08 65);
+  --color-relief-6: oklch(0.72 0.06 55);
+  --color-relief-7: oklch(0.89 0.02 85);
+  --color-shade: oklch(0.31 0.03 70);
+  --color-shade-lit: oklch(0.96 0.03 85);
+  --color-shade-accent: oklch(0.18 0.02 60);
+  --color-sky: oklch(0.87 0.05 240);
+  --color-sky-horizon: oklch(0.93 0.03 85);
+  --color-sky-fog: oklch(0.90 0.03 80);
+  --color-sun: oklch(0.97 0.03 85);
+
+  --font-sans: "Inter var", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Iowan Old Style", Palatino, ui-serif, Georgia, serif;
+}
+
+.dark {
+  --color-canvas: oklch(0.17 0.008 250);
+  --color-surface: oklch(0.212 0.009 250);
+  --color-surface-raised: oklch(0.262 0.011 250);
+  --color-border: oklch(0.33 0.012 250);
+  --color-ink: oklch(0.955 0.003 250);
+  --color-ink-muted: oklch(0.72 0.011 250);
+  --color-accent: oklch(0.72 0.12 225);
+  --color-accent-ink: oklch(0.16 0.01 250);
+  --color-danger: oklch(0.70 0.16 25);
+  --color-accent-soft: oklch(0.28 0.04 230);
+
+
+  /* Dark terrain: the ramp is desaturated and cooled rather than merely
+     darkened, which muddies mid-tones. The highlight is dimmed rather than
+     brightened -- a bright highlight on a dark ground reads as blown out. */
+  --color-relief-0: oklch(0.34 0.03 150);
+  --color-relief-1: oklch(0.37 0.035 140);
+  --color-relief-2: oklch(0.40 0.035 125);
+  --color-relief-3: oklch(0.43 0.03 105);
+  --color-relief-4: oklch(0.46 0.03 85);
+  --color-relief-5: oklch(0.50 0.03 70);
+  --color-relief-6: oklch(0.55 0.025 60);
+  --color-relief-7: oklch(0.66 0.015 80);
+  --color-shade: oklch(0.13 0.01 60);
+  --color-shade-lit: oklch(0.62 0.04 75);
+  --color-shade-accent: oklch(0.10 0.01 50);
+  --color-sky: oklch(0.22 0.03 250);
+  --color-sky-horizon: oklch(0.33 0.03 60);
+  --color-sky-fog: oklch(0.28 0.02 250);
+  --color-sun: oklch(0.88 0.02 240);
+
+  --color-map-sea: oklch(0.21 0.022 240);
+  --color-journey: oklch(0.74 0.15 32);
+  --color-map-land: oklch(0.34 0.014 95);
+  --color-map-coast: oklch(0.48 0.03 232);
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+  .dark html,
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  /* Visible focus everywhere, not just on mouse-avoidant browsers. */
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  /*
+   * A spinner's label: announced, never shown.
+   *
+   * It was revealed under reduced motion, on the reasoning that the global
+   * rule below freezes the ring and a stationary ring says nothing. That was
+   * the wrong trade -- it meant anyone with reduced motion switched on saw the
+   * sentence this was meant to replace. The ring keeps turning instead, slowly;
+   * see the exemption below.
+   */
+  .spinner-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border-width: 0;
+  }
+
+  /* The map animates; honour the OS setting rather than overriding it. */
+  @media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+
+    /*
+     * The spinner is exempt, and turns slowly instead of stopping.
+     *
+     * The preference exists for motion that can trigger vestibular symptoms --
+     * parallax, large translation, zoom. A 28-pixel ring is not that, and
+     * freezing it removes the only signal that anything is happening. Slower
+     * rather than absent is the reading that serves both.
+     */
+    .spinner-ring {
+      animation-duration: 1.8s !important;
+      animation-iteration-count: infinite !important;
+    }
+  }
+}
